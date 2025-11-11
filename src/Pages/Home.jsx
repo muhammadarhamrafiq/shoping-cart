@@ -1,5 +1,12 @@
+import Header from "../Components/Header"
+
 const Home = () => {
-    return <h1>This is Home Page</h1>
+    return (
+        <>
+            <Header />
+            <h1>This is Home</h1>
+        </>
+    )
 }
 
 export default Home
